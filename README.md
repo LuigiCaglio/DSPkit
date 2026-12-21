@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/LuigiCaglio/DSPkit/actions/workflows/ci.yml/badge.svg)](https://github.com/LuigiCaglio/DSPkit/actions/workflows/ci.yml)
 [![Docs](https://github.com/LuigiCaglio/DSPkit/actions/workflows/docs.yml/badge.svg)](https://LuigiCaglio.github.io/DSPkit)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/LuigiCaglio/DSPkit/blob/main/LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![DOI](https://zenodo.org/badge/1175596692.svg)](https://doi.org/10.5281/zenodo.22257118)
 
@@ -38,8 +38,12 @@ Based on NumPy + SciPy + Matplotlib.
 ## Installation
 
 ```bash
-pip install git+https://github.com/LuigiCaglio/DSPkit.git
+pip install dspkit-toolbox
 ```
+
+The package is imported as `dspkit`. Install it, not `dspkit`, which on PyPI is
+an unrelated project with the same import name. If you installed DSPkit from
+GitHub before, run `pip uninstall dspkit` first.
 
 **Requirements:** Python ≥ 3.10, NumPy ≥ 1.24, SciPy ≥ 1.10, Matplotlib ≥ 3.7
 
@@ -93,7 +97,7 @@ dsp.plot_pdf(xi, density, hist_data=a1)
 
 ## Examples
 
-Runnable scripts with plots are in the [`examples/`](examples/) folder:
+Runnable scripts with plots are in the [`examples/`](https://github.com/LuigiCaglio/DSPkit/tree/main/examples) folder:
 
 | Script | Demonstrates |
 |---|---|
@@ -137,4 +141,4 @@ pytest
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/LuigiCaglio/DSPkit/blob/main/LICENSE)

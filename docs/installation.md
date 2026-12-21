@@ -1,8 +1,12 @@
 # Installation
 
 ```bash
-pip install git+https://github.com/LuigiCaglio/DSPkit.git
+pip install dspkit-toolbox
 ```
+
+The package is imported as `dspkit`. Install it, not `dspkit`, which on PyPI is
+an unrelated project with the same import name. If you installed DSPkit from
+GitHub before, run `pip uninstall dspkit` first.
 
 For development (editable install):
 

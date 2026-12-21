@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dspkit"
+name = "dspkit-toolbox"
 version = "0.8.1"
 description = "Digital signal processing toolkit for time series data"
 readme = "README.md"
