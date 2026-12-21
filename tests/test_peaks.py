@@ -88,3 +88,19 @@ class TestFindHarmonics:
         # 2nd harmonic (100 Hz) is missing — should still find 1st and 3rd
         assert 1 in ho
         assert 3 in ho
+
+
+@pytest.mark.parametrize("n", [100, 101])
+def test_fft_amplitude_of_the_last_bin(n):
+    # Highest non-Nyquist bin: it has a mirror image, so it must be doubled.
+    fs = float(n)
+    k = (n - 1) // 2
+    x = np.cos(2 * np.pi * k * np.arange(n) / fs)
+    _, amp = fft_spectrum(x, fs, window=None)
+    assert amp[k] == pytest.approx(1.0)
+
+
+def test_fft_nyquist_is_not_doubled():
+    x = np.cos(np.pi * np.arange(100))
+    _, amp = fft_spectrum(x, 100.0, window=None)
+    assert amp[-1] == pytest.approx(1.0)

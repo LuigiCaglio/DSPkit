@@ -187,8 +187,9 @@ def fft_spectrum(
     freqs = np.fft.rfftfreq(N, d=1.0 / fs)
 
     amplitude = np.abs(X) * acf / N
-    # Double interior bins to account for the discarded negative-frequency mirror
-    amplitude[1:-1] *= 2.0
+    # Double every bin that has a discarded negative-frequency mirror: all but
+    # DC and, for even N, Nyquist. For odd N the last bin is not Nyquist.
+    amplitude[1:(N + 1) // 2] *= 2.0
 
     if scaling == "rms":
         amplitude /= np.sqrt(2.0)

@@ -2,7 +2,7 @@
 DSPkit — a digital signal processing toolkit for time series data.
 """
 
-__version__ = "0.8.0"
+__version__ = "0.8.1"
 
 from dspkit.spectral import (
     fft_spectrum,
