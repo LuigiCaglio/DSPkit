@@ -11,7 +11,7 @@ DSPkit provides a clean, function-based API for everyday signal processing: spec
 | Module | What it does |
 |---|---|
 | [`spectral`](api/spectral.md) | Three PSD estimators — Welch, Blackman-Tukey and autoregressive — plus FFT spectrum, CSD, coherence, autocorrelation, and advice on the segment length they all depend on |
-| [`filters`](api/filters.md) | Zero-phase Butterworth filters (LP / HP / BP / BS / notch) and decimation |
+| [`filters`](api/filters.md) | Zero-phase Butterworth filters (LP / HP / BP / BS / notch), design from an attenuation target, and decimation |
 | [`utils`](api/utils.md) | Detrend, RMS, peak, crest factor, numerical integration and differentiation |
 | [`timefreq`](api/timefreq.md) | STFT, CWT scalogram (analytic Morlet), Wigner-Ville, Smoothed Pseudo WVD, Fourier synchrosqueezing |
 | [`instantaneous`](api/instantaneous.md) | Hilbert transform → envelope, instantaneous phase & frequency |

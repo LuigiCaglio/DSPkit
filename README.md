@@ -18,7 +18,7 @@ Based on NumPy + SciPy + Matplotlib.
 | Module | Functions |
 |---|---|
 | `spectral` | FFT amplitude spectrum, Welch PSD, Blackman-Tukey PSD, AR (Burg / Yule-Walker) PSD, CSD, coherence, autocorrelation, resolution bandwidth and segment-length advice |
-| `filters` | Lowpass / highpass / bandpass / bandstop / notch filters, decimation |
+| `filters` | Lowpass / highpass / bandpass / bandstop / notch filters, design from a stopband attenuation target, decimation |
 | `utils` | Detrend, RMS, peak, crest factor, integration, differentiation |
 | `timefreq` | STFT spectrogram, CWT scalogram (Morlet), Wigner-Ville, Smoothed Pseudo WVD |
 | `instantaneous` | Hilbert envelope, instantaneous phase & frequency |
